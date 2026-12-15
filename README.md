@@ -1,4 +1,4 @@
-# AI Career Roadmap Generator
+# CareerGo
 
 A vanilla JavaScript web app and Capacitor Android shell for student career guidance and college placement workflows. The repository contains Firebase, FastAPI, Firestore, Storage, Gemini, and Android integration code, but **is not production-ready**: live Firebase/Gemini configuration is absent, career assessment is not implemented, API rate limiting is not configured, and Android release build/device validation is outstanding. The backend suite passed 53 tests in the latest local run; live service flows remain unverified. See the [QA report](docs/TESTING.md) before deployment.
 
