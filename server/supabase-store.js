@@ -44,7 +44,6 @@ function emptyLocalState() {
     ai_usage: {},
     system_settings: {},
     audit_logs: {},
-    firebase_user_migrations: {},
     user_skills: {},
     profile_extensions: {}
   };
