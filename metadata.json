@@ -1,0 +1,8 @@
+{
+  "name": "CareerGo",
+  "description": "Personalized career guidance and placement preparation for students and campus teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f5f7fb">
+    <title>Privacy Policy — CareerGo</title>
+    <meta name="description" content="CareerGo Privacy Policy explaining data collection, Google Sign-In, Supabase authentication, storage security, data retention, account deletion, and support contact.">
+    <meta property="og:title" content="Privacy Policy — CareerGo">
+    <meta property="og:description" content="Learn how CareerGo collects, protects, retains, and deletes your personal and learning data.">
+    <link rel="icon" type="image/png" href="/assets/careergo-logo.png">
+    <link rel="apple-touch-icon" href="/assets/careergo-logo.png">
+    <link rel="stylesheet" href="/css/styles.css?v=20261214-12">
+  </head>
+  <body class="legal-page">
+    <main class="legal-shell">
+      <header class="legal-header">
+        <a class="legal-brand" href="/">
+          <img src="/assets/careergo-logo.png" decoding="async" alt="CareerGo">
+        </a>
+        <nav class="legal-nav" aria-label="Legal navigation">
+          <a href="/">Home</a>
+          <a href="/#login">Sign in</a>
+          <a href="/terms">Terms of Service</a>
+        </nav>
+      </header>
+
+      <article class="panel legal-card">
+        <h1>CareerGo Privacy Policy</h1>
+        <p class="legal-meta">Last Updated: December 13, 2026 &middot; Application: CareerGo &middot; Contact: <a href="mailto:{{SUPPORT_EMAIL}}">{{SUPPORT_EMAIL}}</a></p>
+
+        <section>
+          <h2>1. Introduction &amp; Scope</h2>
+          <p>CareerGo ("we", "our", or "us") is a career guidance, skill-building, learning roadmap, and campus placement preparation platform available on the web and Android. This Privacy Policy describes what personal information CareerGo collects, how we authenticate accounts using Google Sign-In and Supabase Authentication, how we store and secure your records, how long we retain data, and how you can delete your account and associated information at any time.</p>
+        </section>
+
+        <section>
+          <h2>2. Information We Collect</h2>
+          <ul>
+            <li><strong>Account &amp; Identity Information:</strong> When you create an account or sign in using email/password or Continue with Google, we collect your display name, email address, optional profile photo URL, and a unique account identifier (UUID) managed by Supabase Authentication.</li>
+            <li><strong>Student Profile &amp; Academic Details:</strong> Information you voluntarily enter into your CareerGo profile, such as your college or university, degree program, academic department, study year, expected graduation year, technical skills, and career interests.</li>
+            <li><strong>Learning &amp; Career Records:</strong> Personalized career roadmaps, milestone progress, saved courses and enrollments, skill-gap evaluations, career assessments, job-description analyses, and mock interview practice sessions and feedback.</li>
+            <li><strong>Uploaded Private Files:</strong> Documents you choose to upload to your private account, including resumes, certificates, and learning materials, along with file metadata (file name, MIME type, size, and category).</li>
+            <li><strong>Technical &amp; Security Logs:</strong> Essential server request metadata and security audit logs used to protect accounts, enforce account ownership controls, and maintain platform reliability.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>3. Google Sign-In &amp; Supabase Authentication</h2>
+          <p>CareerGo uses <strong>Supabase Authentication</strong> as its identity provider, with optional <strong>Continue with Google</strong> sign-in powered by Google OAuth 2.0:</p>
+          <ul>
+            <li><strong>Minimal OAuth Scopes:</strong> When you sign in with Google, CareerGo requests only basic identity profile information (your name, email address, and profile avatar) needed to create and authenticate your CareerGo Account.</li>
+            <li><strong>No Google Productivity Data Access:</strong> CareerGo does <strong>not</strong> request access to, read, modify, or store your Gmail messages, Google Drive files, Google Calendar events, or Google Contacts.</li>
+            <li><strong>Session Verification:</strong> Every protected backend API request verifies your signed Supabase session token on the server before reading or modifying any account data.</li>
+            <li><strong>Google API Limited Use Compliance:</strong> Information received from Google Sign-In is used solely to authenticate your CareerGo Account and display your profile identity within the application, and is never sold, shared with advertisers, or used to train generalized AI models.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>4. How We Use Your Information</h2>
+          <ul>
+            <li>To create, authenticate, and secure your CareerGo Account and keep your personal career data isolated to your account.</li>
+            <li>To save and synchronize your roadmaps, course progress, resumes, certificates, assessments, and interview history across sessions.</li>
+            <li>To generate personalized career guidance, learning roadmaps, skill-gap evaluations, resume feedback, job-description matching, and mock interview evaluations using the Google Gemini API.</li>
+            <li>To prevent unauthorized access, detect abuse, and comply with applicable legal obligations.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>5. Data Storage &amp; Security</h2>
+          <ul>
+            <li><strong>Encrypted Transport:</strong> All communications between your browser or Android app, CareerGo servers, Supabase, and the Google Gemini API are encrypted in transit via HTTPS/TLS.</li>
+            <li><strong>Database Isolation (PostgreSQL RLS):</strong> User records are stored in Supabase PostgreSQL with Row Level Security (RLS) enabled on every application table, restricting user records strictly to the verified account owner.</li>
+            <li><strong>Private File Storage:</strong> Uploaded resumes, certificates, and learning materials are stored in private, non-public Supabase Storage buckets organized by verified user ID (`users/{user_id}/...`). Files are never exposed via permanent public links and are accessed only through short-lived, server-generated signed URLs after ownership verification.</li>
+            <li><strong>No Data Sales:</strong> CareerGo never sells, rents, or trades your personal data or uploaded documents to third parties.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>6. Data Retention &amp; Deletion</h2>
+          <p>We retain your account and career records only for as long as your CareerGo Account remains active or as needed to provide the service.</p>
+          <ul>
+            <li><strong>Individual Item Deletion:</strong> You can delete individual resumes, private files, roadmaps, job-description analyses, and mock interview sessions directly within CareerGo at any time.</li>
+            <li><strong>Self-Service Account Deletion:</strong> You can permanently delete your entire CareerGo Account directly from <strong>Profile → Delete account</strong>. Account deletion permanently removes your authentication record, profile, roadmaps, course enrollments, assessments, interviews, and uploaded private storage files.</li>
+            <li><strong>Support Deletion Requests:</strong> If you cannot access your account and want your data deleted, email <a href="mailto:{{SUPPORT_EMAIL}}">{{SUPPORT_EMAIL}}</a> from your registered email address and we will verify and process your deletion request promptly.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>7. Your Privacy Rights</h2>
+          <p>Depending on your jurisdiction, you have the right to access, correct, export, or permanently delete your personal information, and to revoke Google Sign-In access at any time from your Google Account security settings.</p>
+        </section>
+
+        <section>
+          <h2>8. Policy Updates &amp; Contact</h2>
+          <p>We may update this Privacy Policy as CareerGo evolves. Any updates will be posted on this page with a revised "Last Updated" date.</p>
+          <p><strong>CareerGo Support &amp; Privacy Contact</strong><br>Email: <a href="mailto:{{SUPPORT_EMAIL}}">{{SUPPORT_EMAIL}}</a></p>
+        </section>
+      </article>
+    </main>
+  </body>
+</html>
